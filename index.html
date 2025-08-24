@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"> <!--aseguramos que se muestren bien tildes y ñ -->
+  <title>Laboratorio</title>
+  <!--conexion con el css-->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--contenedor principal del formulario-->
+  <div class="laboratorio">
+    <h1>Laboratorio</h1>
+    <!--formulario principal-->
+    <form id="mi_formulario">
+      <!--campo de texto-->
+      <div class="texto">
+        <input type="text" id="mi_texto" placeholder="Escriba un texto" required>
+      </div>
+      <!--boton para enviar-->
+      <input type="submit" value="Mostrar">
+    </form>
+    <!--aqui se mostrara el resultado con js-->
+    <p id="resultado"></p>
+  </div>
+  <!--conexion con el js -->
+  <script src="script.js"></script>
+</body>
+</html>
